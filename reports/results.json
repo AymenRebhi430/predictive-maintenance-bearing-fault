@@ -1,0 +1,72 @@
+{
+  "seed": 7,
+  "train_bearings": 70,
+  "test_bearings": 30,
+  "test_windows": 300,
+  "node_budget": 15,
+  "time_and_envelope_features": {
+    "threshold": 0.5,
+    "catch_rate": 0.9666666666666667,
+    "false_alarm_rate": 0.0,
+    "misses": 2,
+    "false_alarms": 0,
+    "test_cost_eur": 40000,
+    "depth": 1,
+    "nodes": 3,
+    "leaves": 2
+  },
+  "time_domain_only": {
+    "threshold": 0.03,
+    "catch_rate": 0.7,
+    "false_alarm_rate": 0.725,
+    "misses": 18,
+    "false_alarms": 174,
+    "test_cost_eur": 447000,
+    "depth": 3,
+    "nodes": 13,
+    "leaves": 7
+  },
+  "baselines_on_primary_seed": {
+    "alarm_on_everything_cost": 120000,
+    "never_alarm_cost": 1200000
+  },
+  "fault_frequency_lift": {
+    "env_bpfo": 9.03,
+    "env_bpfi": 2.0,
+    "env_bsf": 1.56,
+    "env_ftf": 0.53
+  },
+  "robustness": {
+    "repeats": 10,
+    "catch_rate": {
+      "mean": 0.96,
+      "std": 0.062
+    },
+    "false_alarm_rate": {
+      "mean": 0.004,
+      "std": 0.009
+    },
+    "cost_full": {
+      "mean": 48450.0,
+      "std": 74639.299
+    },
+    "cost_time_only": {
+      "mean": 239700.0,
+      "std": 169689.455
+    },
+    "cost_alarm_all": {
+      "mean": 120000.0,
+      "std": 0.0
+    },
+    "cost_never_alarm": {
+      "mean": 1200000.0,
+      "std": 0.0
+    },
+    "nodes": {
+      "mean": 4.8,
+      "std": 1.989
+    },
+    "share_of_seeds_full_model_beats_time_only": 0.9,
+    "share_of_seeds_full_model_beats_both_baselines": 0.8
+  }
+}
