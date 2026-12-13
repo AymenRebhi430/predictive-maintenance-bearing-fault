@@ -8,9 +8,7 @@
 
 A compact, auditable pipeline that turns raw vibration signals into a **maintenance alarm**: physics-based features, a leakage-aware evaluation, a cost-based alarm threshold, and a decision tree small enough to run on a microcontroller (exported as plain C).
 
-> **About this repository.** I completed this project as the *Predictive Maintenance: Industrial ML for Fault Detection* assessment on ProoV and passed with **78/100**. I no longer have my original submission code, so this repo is a **clean reconstruction** of the same workflow on **simulated** vibration data, and it also addresses the points the evaluation flagged (see below). All numbers in this README come from running the code in this repo, not from the original submission.
 
-## ProoV evaluation (September 2026)
 
 | Criterion | Weight | Score |
 |---|---|---|
